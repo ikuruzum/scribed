@@ -1,0 +1,22 @@
+# Build output
+/scribed
+/dist/
+
+# Local config & data
+scribed.yaml
+*.db
+*.db-wal
+*.db-shm
+
+# Generated transcripts & recordings
+/transcripts/
+/recordings/
+
+# Models (large binaries)
+*.bin
+/models/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
